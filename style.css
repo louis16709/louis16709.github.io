@@ -1,0 +1,224 @@
+body {
+	background-image: url("Images/Math.jpg");
+	background-position: center;
+	background-size: cover;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+}
+button {font-size:13px; width: 150px; height: 25px; transition: width 0.2s linear, height 0.2s linear, font-size 0.2s linear;}
+button:hover {width: 175px; height: 30px; font-size: 17px;}
+.MainBody {
+	background-color: #dee0e3;
+	opacity: 0.85;
+}
+
+#pushdown {padding-bottom: 30px;}
+.pushback {padding-left: 15px;}
+
+@keyframes SlideUp{
+	from {transform: translateY(-100px); opacity: 0;}
+	to {transform: translateY(0); opacity: 1;}
+}
+.animate-Slide {animation: SlideUp 0.3s ease forwards;}
+
+.Flex {
+	display:flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+.Overview{flex:3; padding-left: 20px;}
+.Imgs{flex:1; margin-left: 15px; margin-right: 15px}
+.Titlecard{border: 2px dashed black;}
+
+.Map{
+	position: relative;
+	width: 80vw;
+	height: 60vh;
+	background-color: white;
+	margin-bottom: 30px;
+	margin-top: 15px;
+	border: 2px solid black;
+}
+.MCQ {
+	display: flex; flex-wrap: wrap; justify-content: space-around; align-content: center; height: 150px;
+}
+.Option {
+	width: 170px;
+	height: 35px;
+	font-size: 14px;
+	transition: width 0.2s linear, height 0.2s linear, font-size 0.2s linear;
+}
+#PolynomialsImg {
+	flex: 1 25vw;
+	margin-right: 15px;
+}
+
+.UseCases {flex: 1 50%;}
+.CommonProblems {flex: 1 50%;}
+.RMB{
+	color: red;
+	font-size: 5px;
+}
+.Header {
+	font-size: 32px;
+}
+
+.abtLNagb {
+	font-size: 21px;
+}
+.Elh4 {
+	font-size: 17px;
+}
+
+.Option:hover{width: 190px; height: 50px; font-size: 17px}
+.Title {
+	display: block;
+	background-color: #0786cf95;
+	padding: 2px;
+	padding-top: 12px;
+	font-size: 35px;
+}
+
+.Quiz{
+	flex: 0 0 auto;
+}
+
+.Inline {display: Inline;}
+.AlignCenter {text-align: center;}
+.Page {
+	position: relative;
+}
+
+#game {
+	background-color: #7de1ff;
+	height: 75vh;
+	width: 85vw;
+	margin: 0 auto;
+	border: 2px dashed black;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	flex-direction: row;
+	align-items: center;
+	margin-bottom: 150px;
+	position:relative;
+}
+
+#endScreen {
+	display: none;
+}
+
+#infoPanel {
+	width: 30px;
+	height: 25px;
+	background-color: #338fff;
+	transition: width 0.2s linear, height 0.2s linear;
+}
+#infoPanel:hover {
+	width: 35px;
+	height: 30px;
+	background-color: #338fff;
+	transition: width 0.2s linear, height 0.2s linear;
+}
+#UsefulInfo{
+	background-color: white;
+	height: 50vh;
+	display: none;
+}
+
+.Gamemode {
+	margin-bottom: 50px;
+}
+
+.FullFlex {flex: 100%;}
+
+#ElX {
+	background-color: white;
+	position:absolute;
+	height: 10vh;
+	width: 5vw;
+	border: 1px solid black;
+	text-align: center;
+	display: none;
+	justify-content: center;
+	align-items: center
+}
+
+#ElXText {font-size: 25px;}
+
+@keyframes Disapear{
+	from {opacity: 1;}
+	to {opacity: 0;}
+}
+@keyframes apear{
+	from {opacity: 0;}
+	to {opacity: 1;}
+}
+@keyframes OnClicked{
+	0%{opacity: 1;}
+	15%{opacity: 1; transform: scale(0.5);}
+	30%{opacity: 1; transform: scale(0.5);}
+	75%{opacity: 0; transform: scale(2);}
+	100%{opacity: 0;}
+}
+
+#ElX.Apear{animation: apear 0.35s;}
+#ElX.Disapear{animation: Disapear 0.5s;}
+#ElX.Onclicked {animation: OnClicked 0.75s;}
+
+@media (max-width:800px){
+.Imgs {flex: 100%}
+#LNImg {height: 500px; width: 300px;}
+#Origins {height: 700px;}
+#PolynomialsImg {flex: 100%; margin-right: 0px; margin: 20px;}
+.Option {
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 10px;
+}
+#ElX {
+	width: 11vw;
+}
+#UsefulInfo {
+	font-size: 13px;
+}
+}
+
+@media (max-width:500px) {
+	#Origins {
+		height: 450px;
+		width: 300px;
+	}
+	#LNImg {
+		margin-top: 10px;
+		height: 275px;
+	}
+	#PolynomialsImg {
+		height: 270px;
+		width: 345px;
+	}
+	#DiffImg {
+		height: 280px;
+		width: 345px;
+		margin-bottom: 10px;
+	}
+	button {
+		width: 150px;
+	}
+	nav {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 10px 20px;
+	}
+	#OverviewAboutLn {
+		flex: 100%;
+	}
+	#ElX {
+		width: 22vw;
+	}
+	#UsefulInfo {
+		font-size: 11px;
+	}
+}
